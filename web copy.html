@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio | Beebo</title>
+
+<style>
+/* ===== RESET ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* ===== BODY ===== */
+body{
+  font-family:"Segoe UI", Tahoma, sans-serif;
+  background:#f8fafc;
+  color:#0f172a;
+  font-size:18px;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:#1e40af;
+  padding:20px 0;
+  text-align:center;
+  z-index:100;
+}
+
+nav a{
+  color:white;
+  margin:0 24px;
+  font-weight:700;
+  font-size:18px;
+  text-decoration:none;
+}
+
+/* ===== SECTION ===== */
+section{
+  max-width:1300px;
+  margin:auto;
+  padding:160px 40px 110px;
+}
+
+/* ===== HEADINGS ===== */
+h1{
+  font-size:54px;
+}
+
+h2{
+  font-size:36px;
+  color:#1e40af;
+  margin-bottom:30px;
+}
+
+h2::after{
+  content:"";
+  width:75px;
+  height:5px;
+  background:#2563eb;
+  display:block;
+  margin-top:10px;
+  border-radius:4px;
+}
+
+/* ===== HOME ===== */
+#home{
+  text-align:center;
+}
+
+.profile-img{
+  width:230px;
+  height:230px;
+  border-radius:50%;
+  border:6px solid #2563eb;
+  object-fit:cover;
+  margin-bottom:22px;
+}
+
+.subtitle{
+  color:#475569;
+  font-size:22px;
+}
+
+/* ===== CARD ===== */
+.card{
+  background:white;
+  border-radius:24px;
+  padding:34px;
+  border:1px solid #c7d2fe;
+  box-shadow:0 22px 45px rgba(0,0,0,0.1);
+  transition:0.3s ease;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+/* ===== EDUCATION ===== */
+.school{
+  display:flex;
+  align-items:center;
+  gap:24px;
+}
+
+.school img{
+  width:95px;
+}
+
+/* ===== SKILLS ===== */
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:16px;
+}
+
+.skills span{
+  background:#e0e7ff;
+  color:#1e40af;
+  padding:14px 26px;
+  border-radius:40px;
+  font-weight:700;
+  font-size:18px;
+  transition:0.25s ease;
+}
+
+.skills span:hover{
+  background:#2563eb;
+  color:white;
+  transform:scale(1.1);
+}
+
+/* ===== PORTFOLIO ===== */
+.projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(360px,1fr));
+  gap:55px;
+}
+
+.project-box{
+  display:flex;
+  flex-direction:column;
+  gap:24px;
+}
+
+/* การ์ดข้อความ */
+.project-text{
+  background:white;
+  padding:30px;
+  border-radius:24px;
+  border:1px solid #c7d2fe;
+  box-shadow:0 20px 40px rgba(0,0,0,0.1);
+  transition:0.3s ease;
+}
+
+.project-text:hover{
+  transform:translateY(-8px);
+}
+
+.project-text h3{
+  color:#1e40af;
+  font-size:28px;
+  margin-bottom:12px;
+}
+
+.project-text p{
+  font-size:18px;
+  color:#475569;
+  line-height:1.7;
+}
+
+/* รูปแยกจากการ์ด */
+.project-image{
+  background:white;
+  padding:16px;
+  border-radius:22px;
+  border:1px solid #e5e7eb;
+  box-shadow:0 18px 35px rgba(0,0,0,0.1);
+  transition:0.3s ease;
+}
+
+.project-image:hover{
+  transform:scale(1.05);
+}
+
+.project-image img{
+  width:100%;
+  height:280px;
+  object-fit:cover;
+  border-radius:18px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  text-align:center;
+  padding:45px;
+  background:#f1f5f9;
+  color:#475569;
+  font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#education">EDUCATION</a>
+  <a href="#skills">SKILLS</a>
+  <a href="#portfolio">PORTFOLIO</a>
+</nav>
+
+<section id="home">
+  <img src="profile.jpg" class="profile-img">
+  <h1>Beebo_lnwza</h1>
+  <p class="subtitle">Student | Full Stack Developer | Robotics</p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="card school">
+    <img src="school-logo.png">
+    <div>
+      <p><strong>โรงเรียนสวนกุหลาบวิทยาลัย รังสิต</strong></p>
+      <p>ห้องเรียนพิเศษ Gifted Education</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card skills">
+    <span>Full Stack Developer</span>
+    <span>Lua (Roblox Studio)</span>
+    <span>Python</span>
+    <span>C++</span>
+    <span>Networking</span>
+    <span>Arduino</span>
+    <span>Raspberry Pi</span>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>Portfolio</h2>
+
+  <div class="projects">
+
+    <div class="project-box">
+      <div class="project-text">
+        <h3>TikTok Content</h3>
+        <p>สร้างคลิปให้ความรู้ด้านเทคโนโลยีและวิทยาศาสตร์ ลง TikTok</p>
+      </div>
+      <div class="project-image">
+        <img src="tiktok.jpg">
+      </div>
+    </div>
+
+    <div class="project-box">
+      <div class="project-text">
+        <h3>Arduino Projects</h3>
+        <p>พัฒนาโปรเจกต์ Arduino ระบบอัตโนมัติ และอิเล็กทรอนิกส์</p>
+      </div>
+      <div class="project-image">
+        <img src="arduino.jpg">
+      </div>
+    </div>
+
+    <div class="project-box">
+      <div class="project-text">
+        <h3>Robotics Competition</h3>
+        <p>เข้าร่วมการแข่งขันหุ่นยนต์และระบบควบคุม</p>
+      </div>
+      <div class="project-image">
+        <img src="robot.jpg">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Beebo_lnwza
+</footer>
+
+</body>
+</html>
